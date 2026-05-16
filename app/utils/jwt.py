@@ -5,7 +5,7 @@ from app.config.settings import SECRET_KEY
 
 ALGORITHM = "HS256"
 
-# Create token
+# Create the token
 def create_token(data: dict):
 
     payload = data.copy()
